@@ -472,6 +472,7 @@ Please enrolled in the following courses to strengthen knowledge and practical s
 |[**✅13-Stanford CME295: Transformers and Large Language model**](https://www.youtube.com/playlist?list=PLoROMvodv4rOCXd21gf0CF4xr35yINeOy)|From basic to advance|
 |[**✅14-Awesome Deep Learning**](https://github.com/ChristosChristofidis/awesome-deep-learning)|From basic to advance|
 |[**✅15-Neural Networks and Deep Learning by StatQuest**](https://www.youtube.com/playlist?list=PLblh5JKOoLUIxGDQs4LFFD--41Vzf-ME1)|From basic to advance|
+|[**✅15-MIT 15.773 Hands-On Deep Learning Spring 2024**](https://www.youtube.com/playlist?list=PLUl4u3cNGP60YyhMjYmXuVmX562QcClSp)|[1](https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/)|
 
 ## 👁️ Chapter1: - **Road Map**
 | Title/link| Description | Reading Status |
