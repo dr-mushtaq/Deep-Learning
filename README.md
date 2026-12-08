@@ -261,8 +261,9 @@ Please enrolled in the following courses to strengthen knowledge and practical s
 <details> 
 <summary> <h2>Course 4 - 🧠Convolutional Neural Networks </h2> </summary>
 
-#### Slides and Exercise
+#### Slides and Exercise and Diagram
 - **[deep-learning-specialization](https://github.com/greyhatguy007/deep-learning-specialization/tree/main)** - FREE
+- **[Diagram](https://github.com/dr-mushtaq/Deep-Learning/blob/master/Convolutional%20Neural%20Networks/Diagram.md)** - FREE
   
   ### Week 1-**📚Chapter1:Foundation of Convolutional Neural Networks**
 | Topic Name/Tutorial | Video | Code|Note|Extra Resources|Todo list|
