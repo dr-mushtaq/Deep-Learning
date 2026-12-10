@@ -28,7 +28,6 @@ The A-Z Guide to Deep Learning is designed to provide a comprehensive roadmap fo
 - Subscribe to [Couresesteach on YouTube](https://www.youtube.com/watch?v=A6KWIhgiyKc) and review the [course playlist](https://www.youtube.com/watch?v=A6KWIhgiyKc).
 - Deep Learning Diagram [Deep Learning diagram](https://github.com/dr-mushtaq/Deep-Learning/blob/master/Convolutional%20Neural%20Networks/Deep%20learning%20Diagram.md).
 - Enroll in Complete Machine Learning Courese [Machine Learning!](https://coursesteach.com/course/view.php?id=6) to Solve quiz and find extr resources
-- Machine Leanring Diagram [Diagram!](https://github.com/dr-mushtaq/Machine-Learning/blob/master/Diagram.md) 
 
 
 ## **💡 How to Participate?**
